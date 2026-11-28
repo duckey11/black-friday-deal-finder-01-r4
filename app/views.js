@@ -48,7 +48,7 @@ export function dealCard(d) {
     <p class="evidence">${esc(d.evidence)}</p>
     <p class="source">Price read 28 Nov 2026 &middot; ${esc(d.source)}</p>
     <div class="actions">
-      <a class="btn primary" href="${esc(d.url)}" target="_blank" rel="noopener">Buy at ${esc(d.store)}</a>
+      <a class="btn primary" href="${esc(d.url)}" target="_blank" rel="noopener" aria-label="Buy at ${esc(d.store)} (opens in new tab)">Buy at ${esc(d.store)}</a>
       <a class="btn" href="#/deal/${d.id}">Details</a>
     </div>
   </article>`;
